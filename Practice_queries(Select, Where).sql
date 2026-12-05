@@ -6,11 +6,11 @@ create table Student(
 	Stu_Gender varchar(1)
 );
 
-Insert into Student values(19, 'M.Varshini', 'Civil', 'Tenali', 'F');
-Insert into Student values(55, 'T.Vijaya Rani', 'CSE-AI', 'Ongole', 'F');
-Insert into Student values(23, 'D.Kalyan', 'CSE-AI', 'Narasaraopet', 'M');
-Insert into Student values(08, 'SK.Arif', 'CSE-AI', 'Macharla', 'M');
-Insert into Student values(42, 'P.SK.Sardhar', 'CSE-AI', 'Reddi Gudem', 'M');
+Insert into Student values(19, 'Varshini', 'Civil', 'Tenali', 'F');
+Insert into Student values(02, 'Prabhas', 'CSE-AI', 'Ongole', 'M');
+Insert into Student values(23, 'Kalyan', 'CSE-AI', 'Narasaraopet', 'M');
+Insert into Student values(08, 'Arif', 'CSE-AI', 'Macharla', 'M');
+Insert into Student values(42, 'Sardhar', 'CSE-AI', 'Reddi Gudem', 'M');
 
 Select * from Student;
 
