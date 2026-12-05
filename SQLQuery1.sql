@@ -7,7 +7,7 @@ create table Student(
 );
 
 Insert into Student values(19, 'Varshini', 'Civil', 'Tenali', 'F');
-Insert into Student values(55, 'Prabhas', 'CSE-AI', 'Ongole', 'M');
+Insert into Student values(02, 'Prabhas', 'CSE-AI', 'Ongole', 'M');
 Insert into Student values(23, 'Kalyan', 'CSE-AI', 'Narasaraopet', 'M');
 Insert into Student values(08, 'Arif', 'CSE-AI', 'Macharla', 'M');
 Insert into Student values(42, 'Sardhar', 'CSE-AI', 'Reddi Gudem', 'M');
