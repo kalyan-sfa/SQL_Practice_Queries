@@ -1,3 +1,4 @@
+--Table 1
 create table Actor(
 	ActID int primary key identity(100, 5),
 	ActorName nvarchar(50),
@@ -12,6 +13,7 @@ insert into Actor values('Shah Rukh Khan', 'BFI');
 
 select * from Actor;
 
+--Table 2
 create table lang(
 	ActID int,
 	Actor_lang nvarchar(50),
