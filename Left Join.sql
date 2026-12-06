@@ -25,6 +25,6 @@ insert into Marks values(10, 65);
 
 select * from Marks;
 
-select student.studentID, student.studentName, student.studentBranch, Marks.studentID from student
+select student.studentID, student.studentName, student.studentBranch, Marks.studentMarks from student
 left join Marks
 on student.studentID = Marks.studentID;
